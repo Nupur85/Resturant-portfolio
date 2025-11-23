@@ -1,0 +1,141 @@
+.cont3{
+    margin: auto;
+    text-align: center;
+    margin-top: 50px;
+}
+.cont4{
+    text-align: center;
+    margin-top: 30px;
+    padding: 50px;
+}
+.row1{
+    background-color: #fff8e7;
+    min-height: 100%;
+    padding-bottom: 60px;
+}
+.cont5{
+    text-align: center;
+    margin: 20px;
+}
+.scroll-section {
+  text-align: center;
+  background: linear-gradient(to right, #fff8e7, #ffe0b2);
+  padding: 50px 0;
+  position: relative;
+  overflow: hidden;
+  margin: 20px;
+}
+
+.scroll-section h2 {
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #ff7b00;
+}
+
+.scroll-container {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.scroll-images {
+  display: flex;
+  gap: 20px;
+  animation: scroll 10s linear infinite;
+}
+
+.scroll-images img {
+  width: 170px;
+  height: 250px;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.scroll-images img:hover {
+  transform: scale(1.1);
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.cont6{
+  margin: 50px;
+  text-align: center;
+}
+.card-custom {
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      padding: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 700px;
+      margin: 40px auto;
+    }
+
+    .card-custom img {
+      width: 250px;
+      height: auto;
+    }
+
+    .card-text {
+      color: #505b75;
+      font-weight: 500;
+      text-align: center;
+    }
+
+    .btn-custom {
+      background-color: #ffc54b;
+      color: #404b69;
+      font-weight: 600;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      margin-top: 10px;
+      transition: 0.3s ease;
+    }
+
+    .btn-custom:hover {
+      background-color: #ffb600;
+      color: #222;
+    }
+
+    @media (max-width: 768px) {
+      .card-custom {
+        flex-direction: column;
+        text-align: center;
+      }
+      .card-custom img {
+        margin-bottom: 20px;
+      }
+    }
+.row2{
+    background-color: #fff8e7;
+    min-height: 100%;
+    padding-bottom: 70px;
+    
+    
+}
+
+.cont19 li{
+    list-style: none;
+}
+.footer{
+  background-color:#fff8e9 ;
+}
+body {
+  overflow-x: hidden !important;
+}
+
+html {
+  overflow-x: hidden !important;
+}
+
+* {
+  max-width: 100% !important;
+  box-sizing: border-box;
+}
